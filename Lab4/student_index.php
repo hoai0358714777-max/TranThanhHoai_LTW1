@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__."/dao/StudentDAO.php";
-$studentDAO=new studentDAO();
-$students->$studentDAO->getAll();
+$studentDAO = new studentDAO();
+$students = $studentDAO->getAll();
 require_once __DIR__."/includes/header.php";
 ?>
 <main class="container my-5">
@@ -27,10 +27,10 @@ require_once __DIR__."/includes/header.php";
                 ?>
                     <tr>
                         <td><?=($key+1);?></td>
-                        <td><?=$student->$studentCode;?></td>
-                        <td><?=$student->$fullName;?></td>
-                        <td><?=$student->$phone;?></td>
-                        <td><?=$student->$gender;?></td>
+                        <td><?=$student->studentCode;?></td>
+                        <td><?=$student->fullName;?></td>
+                        <td><?=$student->phone;?></td>
+                        <td><?=$student->gender;?></td>
                         <td>
                             <a href="#" class="btn btn-info btn-sm">Chi tiết</a>
                             <a href="#" class="btn btn-warning btn-sm">Sửa</a>
